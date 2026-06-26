@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Detect if we are running in production or development
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_URL = import.meta.env.VITE_API_URL || 'https://student-project-portal-o51o.onrender.com/api';
 
 const apiClient = axios.create({
   baseURL: API_URL,
